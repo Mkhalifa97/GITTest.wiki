@@ -9,12 +9,12 @@ Date	18/03/2018
 Programmers
 
 
-Name		  Huzayfah Narma 1
-P Number	P1
+Name		  Huzayfah Narma 
+P Number	P15214922
 
 
-Name		  Mohammad Khalifa 2
-P Number	P2
+Name		  Mohammad Khalifa 
+P Number	P!6183157
 
 Clyde exclante , Ryan Hayton and Farhan Hansildaar.
 List all tasks completed this session by the above programmers. What went well, what problems did you face?
