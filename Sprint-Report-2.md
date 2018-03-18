@@ -16,7 +16,7 @@ P Number	P15214922
 Name		  Mohammad Khalifa 
 P Number	P!6183157
 
-Clyde exclante , Ryan Hayton and Farhan Hansildaar.
+Clyde Escalante , Ryan Hayton and Farhan Hansildaar.
 List all tasks completed this session by the above programmers. What went well, what problems did you face?
 
 
